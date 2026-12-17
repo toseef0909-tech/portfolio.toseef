@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muhammad Toseef | Portfolio</title>
+<meta name="claude:search" content="Minimal black and white personal portfolio of Muhammad Toseef, a first-semester computer engineering student at UET. Simple elegant single page with an about section, technical and soft skills, interests in physics and math, a contact form and email, and a large name in the footer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--text:#0a0a0a;--muted:#6b6b6b;--line:#e2e2e2;--inv-bg:#0a0a0a;--inv-text:#fff;color-scheme:light dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--text:#f5f5f5;--muted:#a0a0a0;--line:#2a2a2a;--inv-bg:#f5f5f5;--inv-text:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--text:#f5f5f5;--muted:#a0a0a0;--line:#2a2a2a;--inv-bg:#f5f5f5;--inv-text:#0a0a0a}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;font-weight:300;line-height:1.75;letter-spacing:.01em}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;padding:26px 0;border-bottom:1px solid var(--line)}
+nav .logo{font-family:"Great Vibes","Snell Roundhand","Brush Script MT",cursive;font-size:1.8rem;line-height:1}
+nav div a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:.9rem;letter-spacing:.08em;text-transform:uppercase}
+nav div a:hover{color:var(--text)}
+.hero{text-align:center;padding:90px 0 80px}
+.hero .hi{color:var(--muted);letter-spacing:.2em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-family:"Great Vibes","Snell Roundhand","Brush Script MT",cursive;font-weight:400;font-size:clamp(3.4rem,13vw,6.5rem);line-height:1.1;margin:14px 0 10px}
+.hero p{color:var(--muted);max-width:520px;margin:0 auto;font-size:1.05rem}
+.btn{display:inline-block;margin-top:30px;padding:13px 34px;background:var(--inv-bg);color:var(--inv-text);text-decoration:none;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;border:1px solid var(--inv-bg)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font-weight:500;font-size:.85rem;letter-spacing:.25em;text-transform:uppercase;margin:0 0 28px}
+.about{font-size:1.1rem;max-width:680px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:40px}
+h3{font-weight:500;font-size:1rem;margin:0 0 12px}
+ul{list-style:none;margin:0;padding:0}
+li{padding:9px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+li:last-child{border-bottom:0}
+form{max-width:560px;display:grid;gap:18px}
+label{display:block;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px}
+input,textarea{width:100%;padding:12px 14px;border:1px solid var(--line);background:transparent;color:var(--text);font:inherit;border-radius:0}
+input:focus,textarea:focus{outline:1px solid var(--text);border-color:var(--text)}
+textarea{min-height:130px;resize:vertical}
+button{justify-self:start;padding:13px 34px;background:var(--inv-bg);color:var(--inv-text);border:1px solid var(--inv-bg);font:inherit;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;border-radius:0}
+.mail{margin-top:26px;color:var(--muted)}
+.mail a{color:var(--text)}
+footer{border-top:1px solid var(--text);margin-top:50px;padding:50px 0 60px;text-align:center}
+footer .big{font-weight:500;font-size:clamp(1.4rem,5vw,2.4rem);letter-spacing:.3em;text-transform:uppercase;padding-left:.3em}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span class="logo">Muhammad Toseef</span><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#interests">Interests</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<div class="hi">Computer Engineering Student · UET</div>
+<h1>Muhammad Toseef</h1>
+<p>Python developer and robotics enthusiast with a deep interest in mathematics and physics.</p>
+<a class="btn" href="#contact">Get in touch</a>
+</header>
+
+<section id="about">
+<h2>About</h2>
+<p class="about">I’m a first-semester Computer Engineering student at UET. I work with Python, build robotics projects, and enjoy understanding the math and physics behind how things work. I like turning ideas into working solutions.</p>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="cols">
+<div><h3>Technical</h3><ul><li>Python</li><li>Robotics projects</li><li>Mathematics</li></ul></div>
+<div><h3>Soft skills</h3><ul><li>Problem solving</li><li>Communication</li><li>Teamwork</li><li>Time management</li><li>Adaptability</li><li>Eagerness to learn</li></ul></div>
+</div>
+</section>
+
+<section id="interests">
+<h2>Interests</h2>
+<div class="cols">
+<div><h3>Physics</h3><p style="margin:0;color:var(--muted)">Exploring how the physical world works.</p></div>
+<div><h3>Mathematics</h3><p style="margin:0;color:var(--muted)">Logic, patterns and problem solving.</p></div>
+<div><h3>Robotics</h3><p style="margin:0;color:var(--muted)">Combining code and hardware.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<form onsubmit="return false">
+<div><label for="n">Name</label><input id="n" type="text" placeholder="Your name"></div>
+<div><label for="e">Email</label><input id="e" type="email" placeholder="you@example.com"></div>
+<div><label for="m">Message</label><textarea id="m" placeholder="Write your message"></textarea></div>
+<button type="button">Send message</button>
+</form>
+<p class="mail">Or email me directly at <a href="mailto:muhammadtoseef0909@gmail.com">muhammadtoseef0909@gmail.com</a></p>
+</section>
+
+<footer><div class="big">Muhammad Toseef</div></footer>
+</div>
+</body>
+</html>
